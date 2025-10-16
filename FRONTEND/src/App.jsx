@@ -1,5 +1,6 @@
 import React, { useState } from "react";
-import CompTracking from "./comptracking/comptracking";
+import CompTracking from "./CompTracking/CompTracking";
+
 
 
 function App() {
